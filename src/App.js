@@ -1,24 +1,19 @@
-import logo from './logo.svg';
 import './App.css';
+import FormComponent from './FormComponent';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
+    <main className="app-shell">
+      <section className="hero-card">
+        <p className="eyebrow">React Form Demo</p>
+        <h1>User Details Form</h1>
+        <p className="intro">
+          Enter the user details below. On submission, the validated data will
+          be shown on the screen immediately.
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+        <FormComponent />
+      </section>
+    </main>
   );
 }
 
